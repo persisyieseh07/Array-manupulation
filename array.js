@@ -4,7 +4,7 @@ let shoppingList = [];
 // Step 2: Add milk, bread, and apples
 shoppingList.push("milk", "bread", "apples");
 
-// Step 3: Replace "bread" with "banana" and "eggs"
+// Step 3: update"bread" with "banana" and "eggs"
 let breadIndex = shoppingList.indexOf("bread");
 if (breadIndex !== -1) {
     shoppingList.splice(breadIndex, 1, "banana", "eggs");
@@ -25,5 +25,6 @@ shoppingList.sort();
 // Step 8: Display the final list
 
 console.log("Final Shopping List:", shoppingList);
+
 
 let items = [];
